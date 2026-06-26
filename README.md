@@ -44,6 +44,7 @@
 - [Bunpro](https://bunpro.jp/ja)
 - [カクヨムー日本語文法](https://kakuyomu.jp/works/16816452219772998069/episodes/16817330656998105526)
 - [日本語文法の基礎](https://wordrabbit.jp/grammar/)
+- [Japanese Grammar Notes (jpnotes.dev)](https://jpnotes.dev/) - Free bilingual JLPT N5→N2 grammar notes with furigana, TTS audio, and Anki decks.
 
 ### Quiz
 - https://nihongokyoshi-net.com/jpq/
