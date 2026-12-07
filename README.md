@@ -12,6 +12,7 @@
 - [言葉・漢字の使い分け まとめ](https://nihongokyoshi-net.com/use-different/)
 - [日本人がよく使うフレーズ・単語を一覧で紹介！](https://nativecamp.net/blog/20240914-Japanese)
 - [OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/zho/pages/home)
+- [JLPT Read — 日语分级阅读与免费学习工具](https://jlptread.com/zh)（支持 N5–N1 分级故事、振假名开关、朗读音频、汉字笔顺动画与免费振假名转换/PDF 字帖）
 - [ベーシック国語](https://www.nhk.or.jp/kokokoza/basickokugo/)
 - [IRODORI Japanese for Life in Japan](https://www.irodori.jpf.go.jp/en/)
   - [生活日本語](https://www.irodori.jpf.go.jp/starter/pdf.html)
