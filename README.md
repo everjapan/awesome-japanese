@@ -34,6 +34,8 @@
 - [ようこそあすなろ学習室へ](https://gakusyu.shizuoka-c.ed.jp/index.html)
 - [ホテルで使えると便利な日本語10選！](https://matcha-jp.com/jp/2598)
 - [FUN!JAPAN](https://www.fun-japan.jp/jp/category/japanese-learning)
+- [Library of Alexandria – Learn Japanese by reading](https://libraryofalexandria.com/pages/learn-japanese)
+
 
 ### Bloggers
 - [kan-東大大学院で言語学を専攻](https://note.com/nihongo_kan/)
