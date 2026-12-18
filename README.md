@@ -47,6 +47,7 @@
 
 ### Quiz
 - https://nihongokyoshi-net.com/jpq/
+- [Japanese Tea Label Quiz（日本茶パッケージ漢字クイズ）](https://www.prefecturestea.com/japanese-tea-label-quiz)
 
 ### Training
 
